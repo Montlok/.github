@@ -1,26 +1,13 @@
-## Montlok
+<div align="center">
 
-We build language models for traditional Mongolian and runtimes for quantitative trading.
+### Quantitative Trading · Traditional Mongolian
 
-### Models
+We build quantitative trading systems, from market signals to execution, with a focus on decision efficiency and risk control.
 
-Weights are published on [Hugging Face](https://huggingface.co/Montlok) under Apache-2.0.
+We also develop technology for traditional Mongolian, from text recognition and translation to orthography, helping preserve the language and carry it forward.
 
-| Model | Languages | Parameters | Summary |
-|---|---|---|---|
-| [DoL-1.5-Flash](https://huggingface.co/Montlok/DoL-1.5-Flash) | Traditional Mongolian, Chinese | 1.9B | Base language model built on a two-stage Recurrent Depth Transformer, continued from the DoL-1.2-OCR language core |
-| [DoL-1.2-Base](https://huggingface.co/Montlok/DoL-1.2-Base) | Traditional Mongolian | 969M | Base language model combining MLA, Mamba-3 and a shared recurrent block |
+<br>
 
-### Corpus access
+[Hugging Face](https://huggingface.co/Montlok) &nbsp;·&nbsp; For corpus access, contact [@KeikaJames](https://github.com/KeikaJames)
 
-If you need the corpus, please contact the owner, [@KeikaJames](https://github.com/KeikaJames).
-
-### Code
-
-- [montlok.cpp](https://github.com/Montlok/montlok.cpp): a CPU runtime for quantitative trading models. PyTorch, scikit-learn, LightGBM and XGBoost models become one `.montlok` file that runs in-process from Python, Rust, C++ or the command line.
-
-### Research areas
-
-- Traditional Mongolian language technology: recognition with vision-language models, translation into Chinese and English, and orthography
-- Efficient model training under limited compute
-- Quantitative trading systems
+</div>
